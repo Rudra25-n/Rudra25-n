@@ -1,6 +1,6 @@
 # Hi 👋, I'm Rudra Bhosale
 
-**CS student at Seneca Polytechnic, Toronto**
+**Computer Programming graduate, Seneca Polytechnic · Toronto**
 
 - 🤖 Building autonomous robotics projects with ROS 2 + Nav2, next up: a search-and-rescue robot
 - 🧠 Building AI automation agents using Python and open-source transformer models

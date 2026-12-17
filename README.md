@@ -2,9 +2,9 @@
 
 **CS student at Seneca Polytechnic, Toronto**
 
-- 🤖 I'm currently building **AI automation agents** using Python and open-source transformer models
+- 🤖 Building autonomous robotics projects with ROS 2 + Nav2, next up: a search-and-rescue robot
+- 🧠 Building AI automation agents using Python and open-source transformer models
 - 🎮 I also work on **game systems** in Unreal Engine 5
-- 📚 Currently sharpening my skills in **Data Structures & Algorithms** and applied AI/ML
 - 📫 How to reach me: rudrab172@gmail.com
 
 ## Connect with me:
